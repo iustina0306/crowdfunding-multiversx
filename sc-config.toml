@@ -1,0 +1,2 @@
+[[proxy]]
+path = "interactor/src/crowdfunding_proxy.rs"
